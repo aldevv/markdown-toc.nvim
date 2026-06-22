@@ -5,20 +5,17 @@
 local M = {}
 
 -- Defaults; override via setup({ ... })
--- Toggle defaults to `gO` so it replaces neovim's built-in popup-style TOC
--- (`gO` from runtime/ftplugin/markdown.lua). Override to `go` or any other
--- key via setup.
 M.config = {
   width = 36,
   keymaps = {
-    toggle      = "gO",   -- toggle TOC sidebar in source buffer; also closes from inside.
+    toggle      = "go",   -- toggle TOC sidebar in source buffer; also closes from inside.
     parent_next = "]h",   -- jump to next parent heading from source buffer.
     parent_prev = "[h",
     sidebar = {
       enter   = "<CR>",          -- jump + close + focus source
       open    = "o",             -- jump + leave sidebar open + focus source
       preview = "<Tab>",         -- jump but stay in sidebar
-      close   = { "q", "gO" },   -- close
+      close   = { "q", "go" },   -- close
     },
   },
 }

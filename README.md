@@ -19,7 +19,7 @@ That's it. No setup body needed; `opts = {}` calls `require("markdown-toc").setu
 
 | Key | Action |
 | --- | --- |
-| `gO` | toggle sidebar (replaces neovim's built-in popup-style TOC) |
+| `go` | toggle sidebar |
 | `]h` | next parent heading (cursor under `###` → next `##`) |
 | `[h` | previous parent heading |
 
@@ -30,7 +30,7 @@ That's it. No setup body needed; `opts = {}` calls `require("markdown-toc").setu
 | `<CR>` | jump to heading, close sidebar, focus source |
 | `o` / double-click | jump, leave sidebar open, focus source |
 | `<Tab>` | preview-jump, stay in the sidebar |
-| `q` / `gO` | close sidebar |
+| `q` / `go` | close sidebar |
 
 ## Customise
 
